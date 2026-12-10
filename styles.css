@@ -214,3 +214,6 @@ body{overflow-x:hidden}
 @media(max-width:900px){.hub-briefing-grid{grid-template-columns:1fr}.hub-status{grid-template-columns:1fr 1fr}.hub-steps{grid-template-columns:1fr 1fr 1fr}.hub-map-field{min-height:360px}}
 @media(max-width:640px){.swordland-hub{padding:12px 8px}.hub-hero{align-items:flex-start;flex-direction:column}.hub-actions{width:100%}.hub-actions button{flex:1}.hub-status,.hub-history-grid{grid-template-columns:1fr 1fr}.hub-steps{grid-template-columns:1fr}.hub-map-field{grid-template-columns:1fr 1fr;grid-template-rows:auto;min-height:0}.hub-map-node{grid-column:auto!important;grid-row:auto!important}.map-swordshrine{grid-column:1/-1!important}.hub-team p{grid-template-columns:76px 1fr}}
 @media(max-width:420px){.hub-status,.hub-history-grid{grid-template-columns:1fr}.hub-actions{display:grid}.hub-map-field{grid-template-columns:1fr}.map-swordshrine{grid-column:auto!important}}
+.event-context.historical{border-color:#6b5330;background:linear-gradient(90deg,rgba(229,182,83,.12),transparent)}
+.hub-hero.historical{margin-bottom:12px;padding:16px;border:1px solid #8d6e31;border-radius:11px;background:rgba(229,182,83,.06)}
+.hub-steps button:disabled{cursor:not-allowed;opacity:.58}
