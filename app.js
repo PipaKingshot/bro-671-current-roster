@@ -1,4 +1,6 @@
-const state={players:[],filtered:[],query:'',rank:'all',origin:'all',event:'all',sort:'power',dir:-1,tab:'overview',compareLeft:0,compareRight:0,progress:{metrics:[],snapshots:[]},progressPlayer:0,progressMetric:'power',swordlandPage:'participants',plannerUnlocked:false,eventStore:null,planner:{assignments:{},buildingAssignments:{},availabilityResponses:{},looterAssignments:{},participantRoles:{}}};
+const dashboardTabs=['overview','compare','progress','trials','heroes','gear','rankings','swordland','tri'];
+const initialTab=dashboardTabs.includes(location.hash.slice(1))?location.hash.slice(1):'overview';
+const state={players:[],filtered:[],query:'',rank:'all',origin:'all',event:'all',sort:'power',dir:-1,tab:initialTab,compareLeft:0,compareRight:0,progress:{metrics:[],snapshots:[]},progressPlayer:0,progressMetric:'power',swordlandPage:'participants',plannerUnlocked:false,eventStore:null,planner:{assignments:{},buildingAssignments:{},availabilityResponses:{},looterAssignments:{},participantRoles:{}}};
 const swordlandStorageKey='bro671-swordland-public-ids';
 const swordlandRolesStorageKey='bro671-swordland-roles';
 const plannerAuthKey='bro671-planner-auth-v1';
@@ -241,7 +243,8 @@ $('#originFilter').addEventListener('change',e=>{state.origin=e.target.value;app
 $('#eventFilter').addEventListener('change',e=>{state.event=e.target.value;apply()});
 $('#mobileSort').addEventListener('change',e=>setSort(e.target.value));
 $('#mobileDir').addEventListener('click',()=>{state.dir*=-1;apply()});
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{state.tab=t.dataset.tab;state.sort=state.tab==='trials'?'mystic':'power';state.dir=-1;if(state.tab==='tri'&&!state.plannerUnlocked)return requestPlannerAccess(()=>apply());apply()});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{state.tab=t.dataset.tab;history.replaceState(null,'',`${location.pathname}${location.search}#${state.tab}`);state.sort=state.tab==='trials'?'mystic':'power';state.dir=-1;requestAnimationFrame(()=>t.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'}));if(state.tab==='tri'&&!state.plannerUnlocked)return requestPlannerAccess(()=>apply());apply()});
+document.querySelector('.section-nav')?.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight'].includes(event.key))return;const tabs=[...document.querySelectorAll('.tab')],current=tabs.indexOf(document.activeElement);if(current<0)return;event.preventDefault();tabs[(current+(event.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length].focus()});
 $('#closeDialog').onclick=()=>$('#profileDialog').close();
 $('#profileDialog').addEventListener('click',e=>{if(e.target===$('#profileDialog'))$('#profileDialog').close()});
 $('#plannerForm').addEventListener('submit',submitPlannerPassword);

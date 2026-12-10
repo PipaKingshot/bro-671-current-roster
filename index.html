@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#07111c">
   <title>BRO 671 Dashboard</title>
   <meta name="description" content="Kingdom 671 Brotherhood roster and Swordland planning dashboard">
-  <link rel="stylesheet" href="styles.css?v=28">
+  <link rel="stylesheet" href="styles.css?v=29">
 </head>
 <body>
   <header class="topbar">
@@ -22,16 +22,31 @@
 
     <section class="metrics" id="metrics" aria-label="Alliance summary"></section>
 
-    <nav class="data-tabs" aria-label="Dashboard sections">
-      <button class="tab active" data-tab="overview">Overview</button>
-      <button class="tab" data-tab="compare">Compare Members</button>
-      <button class="tab" data-tab="progress">Progress</button>
-      <button class="tab" data-tab="trials">Mystic & Trials</button>
-      <button class="tab" data-tab="heroes">Arena Heroes</button>
-      <button class="tab" data-tab="gear">Governor Gear</button>
-      <button class="tab" data-tab="rankings">All Rankings</button>
-      <button class="tab" data-tab="swordland">Swordland Summit <span id="swordlandTabCount" class="tab-count">0</span></button>
-      <button class="tab" data-tab="tri">Tri-Alliance <span class="lock-mark">🔒</span></button>
+    <nav class="section-nav" aria-label="Dashboard sections">
+      <section class="nav-group" aria-labelledby="navAlliance">
+        <header><span class="nav-mark">BRO</span><div><b id="navAlliance">Alliance</b><small>Roster and development</small></div></header>
+        <div class="nav-options">
+          <button class="tab active" data-tab="overview"><span>Overview</span><small>Current roster</small></button>
+          <button class="tab" data-tab="compare"><span>Compare</span><small>Members side by side</small></button>
+          <button class="tab" data-tab="progress"><span>Progress</span><small>Changes over time</small></button>
+        </div>
+      </section>
+      <section class="nav-group" aria-labelledby="navIntel">
+        <header><span class="nav-mark intel">K#</span><div><b id="navIntel">Player intel</b><small>Strength and rankings</small></div></header>
+        <div class="nav-options">
+          <button class="tab" data-tab="trials"><span>Trials</span><small>Mystic and phases</small></button>
+          <button class="tab" data-tab="heroes"><span>Heroes</span><small>Arena defence</small></button>
+          <button class="tab" data-tab="gear"><span>Gear</span><small>Governor equipment</small></button>
+          <button class="tab" data-tab="rankings"><span>Rankings</span><small>All leaderboards</small></button>
+        </div>
+      </section>
+      <section class="nav-group planning-group" aria-labelledby="navPlanning">
+        <header><span class="nav-mark planning">✦</span><div><b id="navPlanning">Event planning</b><small>Private command tools</small></div></header>
+        <div class="nav-options">
+          <button class="tab event-tab" data-tab="swordland"><span>Swordland <em id="swordlandTabCount" class="tab-count">0</em></span><small>Weekly team planner</small></button>
+          <button class="tab event-tab" data-tab="tri"><span>Tri-Alliance <em class="lock-mark">Private</em></span><small>Command room</small></button>
+        </div>
+      </section>
     </nav>
 
     <section class="workspace">
@@ -76,6 +91,6 @@
     </form>
   </dialog>
 
-  <script src="app.js?v=37"></script>
+  <script src="app.js?v=38"></script>
 </body>
 </html>
