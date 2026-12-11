@@ -355,7 +355,17 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Bank Heist Bryce",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Bryce claus",
+          "first_seen": "2026-12-04"
+        }
+      ]
     },
     {
       "public_id": 2,
@@ -541,7 +551,21 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "༺Fae༻",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "༺Pipa Fortifaed༻",
+          "first_seen": "2026-11-22"
+        },
+        {
+          "name": "༺Pipa༻",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 3,
@@ -727,7 +751,37 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "PuZRFssy",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "ZRF",
+          "first_seen": "2026-11-13"
+        },
+        {
+          "name": "BtrThanZeebZRF",
+          "first_seen": "2026-11-15"
+        },
+        {
+          "name": "6thSensGeniusZRF",
+          "first_seen": "2026-11-17"
+        },
+        {
+          "name": "NeverAssumingZRF",
+          "first_seen": "2026-11-20"
+        },
+        {
+          "name": "Idi8tZRF",
+          "first_seen": "2026-11-22"
+        },
+        {
+          "name": "RallyMeZRF",
+          "first_seen": "2026-11-27"
+        }
+      ]
     },
     {
       "public_id": 4,
@@ -913,7 +967,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "srA",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 5,
@@ -1099,7 +1159,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "LaIa",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "》Your_Lala《",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "Gazeebala",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 6,
@@ -1268,7 +1342,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_28158ef25838d74cde4d79cbcc5c14bc02f2c3e7572ab273dc2443eed199a2d2"
+      "identity_key": "h1_28158ef25838d74cde4d79cbcc5c14bc02f2c3e7572ab273dc2443eed199a2d2",
+      "name_history": [
+        {
+          "name": "Kopi Paulo",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 7,
@@ -1454,7 +1534,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Mother of Dragon",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 8,
@@ -1623,7 +1709,13 @@
       "swordland": true,
       "swordland_role": "joiner",
       "membership": "guest",
-      "identity_key": "h1_845931a34a646df0f065f31e0c4deb8775aadd3724e861e52d2f7c31c9a42b69"
+      "identity_key": "h1_845931a34a646df0f065f31e0c4deb8775aadd3724e861e52d2f7c31c9a42b69",
+      "name_history": [
+        {
+          "name": "Snail",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 9,
@@ -1792,7 +1884,13 @@
       "swordland": true,
       "swordland_role": "joiner",
       "membership": "guest",
-      "identity_key": "h1_594a6b3bcbaf14fbf54ff72dd7011aafbd8957492027294dad6cd6b9ddaccf37"
+      "identity_key": "h1_594a6b3bcbaf14fbf54ff72dd7011aafbd8957492027294dad6cd6b9ddaccf37",
+      "name_history": [
+        {
+          "name": "Quizzy Fae",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 10,
@@ -1978,7 +2076,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "DUNKAN",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 11,
@@ -2321,7 +2425,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "MD1 ʚïɞ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 12,
@@ -2507,7 +2617,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Leeloo",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 13,
@@ -2676,7 +2792,13 @@
       "swordland": true,
       "swordland_role": "joiner",
       "membership": "guest",
-      "identity_key": "h1_4a079545f1b41e496295f9147e9247df3ecc4eef5ca17f0d060e2595afb94bf4"
+      "identity_key": "h1_4a079545f1b41e496295f9147e9247df3ecc4eef5ca17f0d060e2595afb94bf4",
+      "name_history": [
+        {
+          "name": "Khäleesį",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 14,
@@ -2862,7 +2984,25 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "༺Pipa༻",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Pips on ice",
+          "first_seen": "2026-11-22"
+        },
+        {
+          "name": "Bubs Pipified",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "Bubs",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 15,
@@ -3031,7 +3171,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_b9fa84bf2bd459a35a17570d4341a009109550c5c57b22e1b208656c877f725d"
+      "identity_key": "h1_b9fa84bf2bd459a35a17570d4341a009109550c5c57b22e1b208656c877f725d",
+      "name_history": [
+        {
+          "name": "Romulus",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 16,
@@ -3217,7 +3363,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Ediii",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 17,
@@ -3387,7 +3539,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Bonsai79",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 18,
@@ -3573,7 +3731,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "༒Longdong༒",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 19,
@@ -3743,7 +3907,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "༺ ͜͡Sin࿐",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 20,
@@ -3929,7 +4099,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "ElBarto",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 21,
@@ -4098,7 +4274,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_2b1300087b3dacb211beb071436424c53551b33f9887fe46d8bb6bfaed8f7f84"
+      "identity_key": "h1_2b1300087b3dacb211beb071436424c53551b33f9887fe46d8bb6bfaed8f7f84",
+      "name_history": [
+        {
+          "name": "DoomsdaySquirrel",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 22,
@@ -4441,7 +4623,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Clemhelou",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 23,
@@ -4610,7 +4798,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_345a874a85fc68081e7d31464b8f06e6c77c346560511b58cb50ef76e7fcc35a"
+      "identity_key": "h1_345a874a85fc68081e7d31464b8f06e6c77c346560511b58cb50ef76e7fcc35a",
+      "name_history": [
+        {
+          "name": "Imperial Bamboo",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 24,
@@ -4796,7 +4990,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "SwanLord",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 25,
@@ -4982,7 +5182,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "OneArmstrong",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 26,
@@ -5168,7 +5374,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Lord Sauron",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 27,
@@ -5495,7 +5707,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Sneaky Pete",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 28,
@@ -5681,7 +5899,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "PennyWise",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Lil UceLasso",
+          "first_seen": "2026-11-17"
+        },
+        {
+          "name": "Lil Uce",
+          "first_seen": "2026-11-22"
+        }
+      ]
     },
     {
       "public_id": 29,
@@ -5850,7 +6082,13 @@
       "swordland": true,
       "swordland_role": "joiner",
       "membership": "guest",
-      "identity_key": "h1_3947195efb1fbbc05ce0782f10a44cf3bb9b115e905201912dac78103fd58f0f"
+      "identity_key": "h1_3947195efb1fbbc05ce0782f10a44cf3bb9b115e905201912dac78103fd58f0f",
+      "name_history": [
+        {
+          "name": "Shmily",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 30,
@@ -6019,7 +6257,13 @@
       "swordland": true,
       "swordland_role": "substitute",
       "membership": "guest",
-      "identity_key": "h1_964cab8fb9a034fed923ff76fc06d920941d18ca1de50213ce61b00c3bddb991"
+      "identity_key": "h1_964cab8fb9a034fed923ff76fc06d920941d18ca1de50213ce61b00c3bddb991",
+      "name_history": [
+        {
+          "name": "Sleepy Owl",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 31,
@@ -6188,7 +6432,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_08f85b09e7a230374c81fe4b1f6d404322bf5a9ce166be20c8563b51594e1e21"
+      "identity_key": "h1_08f85b09e7a230374c81fe4b1f6d404322bf5a9ce166be20c8563b51594e1e21",
+      "name_history": [
+        {
+          "name": "Blackburn",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 32,
@@ -6374,7 +6624,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "༺ Nemesis ༻",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 33,
@@ -6560,7 +6816,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Yuriusss",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 34,
@@ -6746,7 +7008,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Joker King",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 35,
@@ -6915,7 +7183,13 @@
       "swordland": true,
       "swordland_role": "substitute",
       "membership": "guest",
-      "identity_key": "h1_762f74fec5b20446c695bf61031a6caa9dced791480c60317e1a10c69c50140f"
+      "identity_key": "h1_762f74fec5b20446c695bf61031a6caa9dced791480c60317e1a10c69c50140f",
+      "name_history": [
+        {
+          "name": "IIIIIlllllIIllIl",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 36,
@@ -7084,7 +7358,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_df824671bd1930485e315e3757edf5f4444085123c417a94705060b352347a6c"
+      "identity_key": "h1_df824671bd1930485e315e3757edf5f4444085123c417a94705060b352347a6c",
+      "name_history": [
+        {
+          "name": "Nightmare_Panda",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 37,
@@ -7270,7 +7550,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Ichbins",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 38,
@@ -7456,7 +7742,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "imifros",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 39,
@@ -7642,7 +7934,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Rit'n'beast",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 40,
@@ -7828,7 +8126,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Japadaratz",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 41,
@@ -8014,7 +8318,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Laila",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 42,
@@ -8200,7 +8510,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Jûggernàút_HÛLK",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 43,
@@ -8543,7 +8859,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "༺͜͡ৡMŸŦĦÏCৡ͜͡༻",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 44,
@@ -8729,7 +9051,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lord Sunshineᴮᴿᴼ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 45,
@@ -8915,7 +9243,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Ragnar Lodbrok",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 46,
@@ -9101,7 +9435,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lyralesᴮᴿᴼ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 47,
@@ -9287,7 +9627,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lilynx",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 48,
@@ -9473,7 +9819,17 @@
         }
       },
       "swordland": true,
-      "swordland_role": "joiner"
+      "swordland_role": "joiner",
+      "name_history": [
+        {
+          "name": "Highlander",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Snowlander",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 49,
@@ -9816,7 +10172,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "RodriGoret",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 50,
@@ -9985,7 +10347,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_4965c1e4346ae34163101e3dade3db027e9a2b7c75c03b96b5c509a15883d8d4"
+      "identity_key": "h1_4965c1e4346ae34163101e3dade3db027e9a2b7c75c03b96b5c509a15883d8d4",
+      "name_history": [
+        {
+          "name": "LordMagic",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 51,
@@ -10171,7 +10539,21 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "poczuj gire",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Serafina",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "Dominika",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 52,
@@ -10357,7 +10739,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Napoleon",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 53,
@@ -10543,7 +10931,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "MikeMike",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 54,
@@ -10729,7 +11123,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "Gestle",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 55,
@@ -10899,7 +11299,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Ryomen",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 56,
@@ -11085,7 +11491,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Dinosaurier Fae",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "MD's Dino",
+          "first_seen": "2026-11-20"
+        },
+        {
+          "name": "MD's SnowyDino",
+          "first_seen": "2026-12-04"
+        }
+      ]
     },
     {
       "public_id": 57,
@@ -11271,7 +11691,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "IAMPIIE",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 58,
@@ -11457,7 +11883,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "boolio",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 59,
@@ -11643,7 +12075,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Scwlol",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 60,
@@ -11986,7 +12424,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Arrax",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Sztywny pyton",
+          "first_seen": "2026-11-27"
+        },
+        {
+          "name": "Ogór",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 61,
@@ -12329,7 +12781,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "King Ragnar_",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 62,
@@ -12672,7 +13130,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "Vandy",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 63,
@@ -12858,7 +13322,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "ingo",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 64,
@@ -13044,7 +13514,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Louve noire",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 65,
@@ -13230,7 +13706,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lord Dingaling",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 66,
@@ -13416,7 +13898,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "Sugar",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 67,
@@ -13646,7 +14134,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_71eab8447a99cef5a5f083914e0e97efc2ace6e68de5c6380f1cb4f67dd61e81"
+      "identity_key": "h1_71eab8447a99cef5a5f083914e0e97efc2ace6e68de5c6380f1cb4f67dd61e81",
+      "name_history": [
+        {
+          "name": "Frieda off",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 68,
@@ -13832,7 +14326,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Kekst",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 69,
@@ -14018,7 +14518,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "FreckledChaos",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 70,
@@ -14361,7 +14867,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "smemes",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "brycebrycebaby",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "OSE",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 71,
@@ -14530,7 +15050,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "guest",
-      "identity_key": "h1_1ffd03db9609a84562b7144b66fce003df09676bce47fecb69535e10463f8110"
+      "identity_key": "h1_1ffd03db9609a84562b7144b66fce003df09676bce47fecb69535e10463f8110",
+      "name_history": [
+        {
+          "name": "Harley Quinn",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 72,
@@ -14873,7 +15399,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "SpicyMamaDragon",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 73,
@@ -15059,7 +15591,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lord Gi",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 74,
@@ -15228,7 +15766,13 @@
       "swordland": true,
       "swordland_role": "substitute",
       "membership": "guest",
-      "identity_key": "h1_0be75c60b1b1eb98c027750ea9eb90c964fac6123cb6b470b13e88e6f204d190"
+      "identity_key": "h1_0be75c60b1b1eb98c027750ea9eb90c964fac6123cb6b470b13e88e6f204d190",
+      "name_history": [
+        {
+          "name": "Ҩ Λ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 75,
@@ -15414,7 +15958,25 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "SmolShelFae",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "SmolShelbs",
+          "first_seen": "2026-11-13"
+        },
+        {
+          "name": "SmolStoleSanta",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "SmolShelf",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 76,
@@ -15600,7 +16162,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Flying Boogers",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 77,
@@ -15786,7 +16354,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "Nvtysk",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 78,
@@ -15972,7 +16546,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Jeewiz",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "JingleAllTheWizz",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "Jeewiz",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 79,
@@ -16158,7 +16746,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lord Pippiesᴮᴿᴼ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 80,
@@ -16327,7 +16921,13 @@
       "swordland": true,
       "swordland_role": "substitute",
       "membership": "guest",
-      "identity_key": "h1_4904d8425f06998dd902ef9d7ad91010665f17c8d6af5216ea307bdb2613a824"
+      "identity_key": "h1_4904d8425f06998dd902ef9d7ad91010665f17c8d6af5216ea307bdb2613a824",
+      "name_history": [
+        {
+          "name": "Jhettian",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 81,
@@ -16497,7 +17097,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "KubaSon",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 82,
@@ -16683,7 +17289,13 @@
         }
       },
       "swordland": true,
-      "swordland_role": "substitute"
+      "swordland_role": "substitute",
+      "name_history": [
+        {
+          "name": "DannyDangle",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 83,
@@ -16869,7 +17481,17 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Pipa Jr",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Bubs Jr",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 84,
@@ -17099,7 +17721,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_6be5b16d96d1776b572f9018d7e6834aed8d8665257514937b0e1c0e3b057e46"
+      "identity_key": "h1_6be5b16d96d1776b572f9018d7e6834aed8d8665257514937b0e1c0e3b057e46",
+      "name_history": [
+        {
+          "name": "Lil Fae",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 85,
@@ -17285,7 +17913,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Thisdudeking",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 86,
@@ -17628,7 +18262,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "lovelylioncare",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 87,
@@ -17858,7 +18498,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "guest",
-      "identity_key": "h1_914e727fbbbba6f480d2a449ebfca19f8140b3e6d2141bbce8328b2ba8ae24f6"
+      "identity_key": "h1_914e727fbbbba6f480d2a449ebfca19f8140b3e6d2141bbce8328b2ba8ae24f6",
+      "name_history": [
+        {
+          "name": "MinEd",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 88,
@@ -17996,7 +18642,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "༒Ember༒",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 89,
@@ -18109,7 +18761,13 @@
       "swordland": false,
       "swordland_role": "",
       "membership": "former",
-      "identity_key": "h1_7994e63a7392178009d0ff4e16f2f7d7f1e87e472e8d25c2b6ee443cf8ab1809"
+      "identity_key": "h1_7994e63a7392178009d0ff4e16f2f7d7f1e87e472e8d25c2b6ee443cf8ab1809",
+      "name_history": [
+        {
+          "name": "lord407935285",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 90,
@@ -18278,7 +18936,13 @@
       "swordland": true,
       "swordland_role": "substitute",
       "membership": "guest",
-      "identity_key": "h1_bb2eb9a98e3c8588c8e2ebdfa4bde22b68574aa1f5b056de150871ac13193928"
+      "identity_key": "h1_bb2eb9a98e3c8588c8e2ebdfa4bde22b68574aa1f5b056de150871ac13193928",
+      "name_history": [
+        {
+          "name": "Bowser",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 91,
@@ -18447,7 +19111,13 @@
       "swordland": true,
       "swordland_role": "joiner",
       "membership": "guest",
-      "identity_key": "h1_d7830a21a68cbd5672dd2ea27557e675070ac1c572e74077a3488aacd379bc71"
+      "identity_key": "h1_d7830a21a68cbd5672dd2ea27557e675070ac1c572e74077a3488aacd379bc71",
+      "name_history": [
+        {
+          "name": "彡ⓅⒽⓄⒺⓃⒾⓍミ",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 93,
@@ -18633,7 +19303,25 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Gazeebs",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "Gazeepirum",
+          "first_seen": "2026-11-13"
+        },
+        {
+          "name": "Gazeeperiumᶠᵃᵉ",
+          "first_seen": "2026-11-15"
+        },
+        {
+          "name": "༺°Fae°༻",
+          "first_seen": "2026-11-22"
+        }
+      ]
     },
     {
       "public_id": 94,
@@ -18819,7 +19507,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lord Kinsey",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 95,
@@ -19005,7 +19699,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Allstarjp",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 100,
@@ -19191,7 +19891,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "༒ĥàᰒá༒๏§",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 101,
@@ -19377,7 +20083,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "NQB",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "RaccooNQB",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "name": "NQB",
+          "first_seen": "2026-12-10"
+        }
+      ]
     },
     {
       "public_id": 103,
@@ -19563,7 +20283,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "flaunted",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 104,
@@ -19749,7 +20475,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ILUMINADO",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 106,
@@ -19935,7 +20667,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Ember",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 107,
@@ -20121,7 +20859,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Psyco",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 108,
@@ -20307,7 +21051,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "grumpy",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 109,
@@ -20493,7 +21243,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Pochox",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 110,
@@ -20679,7 +21435,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Funnyman",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 111,
@@ -20865,7 +21627,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "KingOfJack",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 112,
@@ -21051,7 +21819,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "USKing12Jr",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 113,
@@ -21237,7 +22011,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "MACC",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 114,
@@ -21423,7 +22203,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Baba Yaga",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 115,
@@ -21609,7 +22395,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ZeroSalt II",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 117,
@@ -21779,7 +22571,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ARES God of War",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 118,
@@ -21965,7 +22763,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Dabudi",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 119,
@@ -22151,7 +22955,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "icyy",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 120,
@@ -22337,7 +23147,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Cytryx",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 121,
@@ -22523,7 +23339,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Grreg",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 122,
@@ -22709,7 +23531,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Saary0",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 123,
@@ -23052,7 +23880,21 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "BARRY",
+          "first_seen": "2026-11-12"
+        },
+        {
+          "name": "BARRY TheLostOne",
+          "first_seen": "2026-11-20"
+        },
+        {
+          "name": "BARRY",
+          "first_seen": "2026-11-27"
+        }
+      ]
     },
     {
       "public_id": 124,
@@ -23238,7 +24080,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ZaFeR",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 125,
@@ -23565,7 +24413,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Master Bryce",
+          "first_seen": "2026-11-12"
+        }
+      ]
     },
     {
       "public_id": 126,
@@ -23751,7 +24605,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Lurls",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 127,
@@ -23937,7 +24797,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "BigEasy",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 128,
@@ -24123,7 +24989,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "papaturkey",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 129,
@@ -24309,7 +25181,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Gardevoir",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 130,
@@ -24495,7 +25373,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "GlitchzZ",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 131,
@@ -24665,7 +25549,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Firestorm Fairy",
+          "first_seen": "2026-11-13"
+        }
+      ]
     },
     {
       "public_id": 132,
@@ -24835,7 +25725,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Joᶠᵃᵉ",
+          "first_seen": "2026-11-15"
+        }
+      ]
     },
     {
       "public_id": 133,
@@ -25005,7 +25901,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Gurry왕달팽이",
+          "first_seen": "2026-11-15"
+        }
+      ]
     },
     {
       "public_id": 134,
@@ -25175,7 +26077,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "hale",
+          "first_seen": "2026-11-15"
+        }
+      ]
     },
     {
       "public_id": 135,
@@ -25345,7 +26253,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Gazeebs",
+          "first_seen": "2026-11-17"
+        }
+      ]
     },
     {
       "public_id": 136,
@@ -25531,7 +26445,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "R0BIN",
+          "first_seen": "2026-11-20"
+        }
+      ]
     },
     {
       "public_id": 137,
@@ -25874,7 +26794,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "BabyCapoKiller63",
+          "first_seen": "2026-11-20"
+        }
+      ]
     },
     {
       "public_id": 138,
@@ -25980,7 +26906,17 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "OverreactingZRF",
+          "first_seen": "2026-11-20"
+        },
+        {
+          "name": "TheRealZRF",
+          "first_seen": "2026-11-22"
+        }
+      ]
     },
     {
       "public_id": 139,
@@ -26323,7 +27259,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ㅎBobTheBuilderㅎ",
+          "first_seen": "2026-11-22"
+        }
+      ]
     },
     {
       "public_id": 140,
@@ -26509,7 +27451,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "ＳΛＬＴ",
+          "first_seen": "2026-11-27"
+        }
+      ]
     },
     {
       "public_id": 141,
@@ -26852,7 +27800,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Peris Ghost",
+          "first_seen": "2026-11-27"
+        }
+      ]
     },
     {
       "public_id": 142,
@@ -27195,7 +28149,17 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Princess Bryce",
+          "first_seen": "2026-11-27"
+        },
+        {
+          "name": "Cindy_Lou_Bryce",
+          "first_seen": "2026-12-04"
+        }
+      ]
     },
     {
       "public_id": 143,
@@ -27381,7 +28345,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "Bryce's Pookie",
+          "first_seen": "2026-12-04"
+        }
+      ]
     },
     {
       "public_id": 144,
@@ -27551,7 +28521,13 @@
         }
       },
       "swordland": false,
-      "swordland_role": ""
+      "swordland_role": "",
+      "name_history": [
+        {
+          "name": "DB1",
+          "first_seen": "2026-12-10"
+        }
+      ]
     }
   ]
 }

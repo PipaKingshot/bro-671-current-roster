@@ -158,6 +158,18 @@ def identity_key(identity_secret: str, governor_id: str) -> str:
     return f"h1_{digest}"
 
 
+def updated_name_history(prior: dict, name: str, seen: str) -> list[dict]:
+    """Keep every name a player has had, oldest first; the last entry is the current name."""
+    history = [dict(entry) for entry in prior.get("name_history") or [] if entry.get("name")]
+    if not history:
+        old = ((prior.get("profile") or {}).get("player") or {}).get("nick_name")
+        if old and old != name:
+            history.append({"name": old, "first_seen": None})
+    if not history or history[-1]["name"] != name:
+        history.append({"name": name, "first_seen": seen})
+    return history
+
+
 def alliance_info(payload: dict) -> dict:
     alliance = payload.get("alliance") or {}
     return pick(
@@ -194,6 +206,7 @@ def main() -> int:
         if name:
             by_name.setdefault(name, []).append(row)
 
+    seen_today = datetime.now(timezone.utc).date().isoformat()
     next_public_id = max((int(row.get("public_id") or 0) for row in existing_rows), default=0) + 1
     refreshed: list[dict] = []
     superseded_public_ids: set[int] = set()
@@ -229,6 +242,7 @@ def main() -> int:
                 "origin": origin,
                 "membership": "current",
                 "profile": sanitize_profile(raw_profile),
+                "name_history": updated_name_history(prior, name, seen_today),
                 "swordland": bool(prior.get("swordland") or prior.get("swordland_role")),
                 "swordland_role": prior.get("swordland_role") or "",
             }
